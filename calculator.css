@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/digital-7-mono');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* colours */
+
+:root {
+    /* colours */
+    --screen-green: #a2b077;
+    --calculator-grey: #444444;
+    --btn-grey: #bfbfbf;
+    --black: #000;
+    --clear-red: #fe6363;
+    --equals-blue: #95d8ff;
+}
+
+body {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/026/333/241/non_2x/back-to-school-education-concept-table-top-view-with-school-stationery-isolated-on-white-background-vector.jpg);
+    background-size: 100vw 100vh;
+    font-family: 'Fredoka', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator-body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--calculator-grey);
+    width: 220px;
+    height: 350px;
+    border-radius: 15px;
+}
+
+.calculator-screen {
+    background-color: var(--screen-green);
+    margin: 25px 18px 20px ;
+    font-family: 'Digital-7 Mono', sans-serif;
+    border-radius: 10px;
+    text-align: right;
+    padding: 2px 10px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-x: auto;
+}
+
+#history {
+    font-size: 1.35rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#user-input-ans {
+    font-size: 2rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 210px;
+}
+
+.btn-row {
+    display: flex;
+    gap: 6px;
+}
+
+.btn {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1rem;
+    text-align: center;
+    background-color: var(--btn-grey);
+    border: none;
+    border-radius: 30px;
+    width: 40px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 3px 0 #000;
+    outline: none;
+}
+
+.pressed {
+    transform: scale(0.95);
+    box-shadow: 0 0 3px 0 #000;
+    outline: none;
+}
+
+#clear-btn {
+    background-color: var(--clear-red);
+}
+
+#equal-btn {
+    background-color: var(--equals-blue);
+}
+
+#times-btn,
+#plus-btn,
+#equal-btn,
+#minus-btn {
+    font-size: 1.1rem;
+    line-height: 30px;
+}
+
+#power-btn,
+#dot-btn {
+    font-size: 1.3rem;
+}
+
+#divide-btn {
+    font-size: 1.4rem;
+    line-height: 30px;
+}

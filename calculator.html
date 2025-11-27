@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculator</title>
+        <link rel="stylesheet" href="calculator.css">
+        <script src="https://kit.fontawesome.com/b8623ad47f.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <main>
+            <!-- calculator body -->
+            <div class="calculator-body">
+                <!-- calculator screen -->
+                <div class="calculator-screen">
+                    <p id="history"></p>
+                    <p id="user-input-ans"></p>
+                </div>
+                <!-- calculator buttons -->
+                <div class="btn-container">
+                    <div class="btn-row">
+                        <button type="button" id="clear-btn" value="AC" class="btn" data-type="action">AC</button>
+                        <button type="button" id="power-btn" value="^" class="btn" data-type="operator">^</button>
+                        <button type="button" id="percentage-btn" value="%" class="btn" data-type="operator">%</button>
+                        <button type="button" id="divide-btn" value="/" class="btn" data-type="operator">&divide;</button>
+                    </div>
+                    <div class="btn-row">
+                        <button type="button" id="seven-btn" value="7" class="btn" data-type="number">7</button>
+                        <button type="button" id="eight-btn" value="8" class="btn" data-type="number">8</button>
+                        <button type="button" id="nine-btn" value="9" class="btn" data-type="number">9</button>
+                        <button type="button" id="times-btn" value="*" class="btn" data-type="operator">x</button>
+                    </div>
+                    <div class="btn-row">
+                        <button type="button" id="four-btn" value="4" class="btn" data-type="number">4</button>
+                        <button type="button" id="five-btn" value="5" class="btn" data-type="number">5</button>
+                        <button type="button" id="six-btn" value="6" class="btn" data-type="number">6</button>
+                        <button type="button" id="minus-btn" value="-" class="btn" data-type="operator">-</button>
+                    </div>
+                    <div class="btn-row">
+                        <button type="button" id="one-btn" value="1" class="btn" data-type="number">1</button>
+                        <button type="button" id="two-btn" value="2" class="btn" data-type="number">2</button>
+                        <button type="button" id="three-btn" value="3" class="btn" data-type="number">3</button>
+                        <button type="button" id="plus-btn" value="+" class="btn" data-type="operator">+</button>
+                    </div>
+                    <div class="btn-row">
+                        <button type="button" id="zero-btn" value="0" class="btn" data-type="number">0</button>
+                        <button type="button" id="dot-btn" value="." class="btn" data-type="number">.</button>
+                        <button type="button" id="del-btn" value="DEL" class="btn" data-type="action"><i class="fa-solid fa-delete-left"></i></button>
+                        <button type="button" id="equal-btn" value="=" class="btn" data-type="action">=</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script src="calculator.js"></script>
+    </body>
+</html>
